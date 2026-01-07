@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": { "value": "eastus" },
+    "hubRgName": { "value": "rg-hub-network" },
+    "spokeRgName": { "value": "rg-spoke-workload" },
+    "hubVnetName": { "value": "vnet-hub" },
+    "spokeVnetName": { "value": "vnet-spoke" },
+    "bastionName": { "value": "bas-hub-01" },
+    "bastionPipName": { "value": "pip-bastion-hub" },
+    "workloadAdminUsername": { "value": "azureuser" },
+    "workloadSshPublicKey": { "value": "ssh-ed25519 AAAA_REPLACE_WITH_YOUR_PUBLIC_KEY" }
+  }
+}

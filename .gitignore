@@ -1,0 +1,59 @@
+# =========================
+# OS / Editor files
+# =========================
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# =========================
+# Azure / Bicep artifacts
+# =========================
+
+# Bicep build cache
+*.bicep.cache
+
+# ARM / deployment outputs
+*.jsonc
+
+# =========================
+# Secrets / credentials
+# =========================
+
+# SSH keys (IMPORTANT)
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.pem
+*.pfx
+*.ppk
+
+# Any SSH directories
+.ssh/
+**/.ssh/
+
+# Generic secret patterns
+*secret*
+*secrets*
+*private*
+*credentials*
+
+# =========================
+# Local parameter overrides
+# =========================
+
+# Optional local-only parameter files
+infra/*parameters.local.json
+
+# =========================
+# Logs / temp files
+# =========================
+
+*.log
+tmp/
+temp/
